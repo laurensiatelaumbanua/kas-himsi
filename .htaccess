@@ -1,0 +1,13 @@
+# Matikan tampilan daftar isi folder
+Options -Indexes
+
+RewriteEngine On
+
+# Blokir akses langsung ke folder config & database lewat browser
+RewriteRule ^config/ - [F,L]
+RewriteRule ^database/ - [F,L]
+
+# Blokir akses ke semua file .sql di mana pun
+<FilesMatch "\.sql$">
+    Require all denied
+</FilesMatch>

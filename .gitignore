@@ -1,0 +1,14 @@
+# Kredensial database - JANGAN pernah di-push ke publik
+config/koneksi.php
+
+# File sistem
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log & cache
+*.log
+
+# File editor/IDE
+.vscode/
+.idea/
